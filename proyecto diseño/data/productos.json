@@ -1,0 +1,35 @@
+[
+  {
+    "$type": "electornico",
+    "Meses_Garantia": 2,
+    "Voltaje": 1000,
+    "Identificador": "33253afc",
+    "Nombre": "laptop",
+    "Precio_Base": 2000,
+    "Utilidad": 1,
+    "Stock_Actual": 2,
+    "Categoria": "Electronico"
+  },
+  {
+    "$type": "electornico",
+    "Meses_Garantia": 12,
+    "Voltaje": 100,
+    "Identificador": "7a19addf",
+    "Nombre": "bateria ",
+    "Precio_Base": 200000,
+    "Utilidad": 10000,
+    "Stock_Actual": 20,
+    "Categoria": "Electronico"
+  },
+  {
+    "$type": "electornico",
+    "Meses_Garantia": 13,
+    "Voltaje": -1,
+    "Identificador": "32ed22ac",
+    "Nombre": "telefono ",
+    "Precio_Base": 15000,
+    "Utilidad": 3000,
+    "Stock_Actual": 2,
+    "Categoria": "Electronico"
+  }
+]
